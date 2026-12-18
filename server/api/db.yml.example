@@ -1,0 +1,7 @@
+# Copy this file to db.yml (same folder) and put in your own PostgreSQL login.
+# db.yml is listed in .gitignore so your password is never committed.
+host: localhost
+database: swen344
+user: swen344
+password: your-password-here
+port: 5432

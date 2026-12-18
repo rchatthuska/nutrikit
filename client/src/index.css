@@ -1,0 +1,70 @@
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background-color: #fff8dc;
+  /* The CI adds a build-info footer with position:absolute; bottom:0.
+     Positioning the body makes that "bottom of the page", not "bottom of the first screen",
+     and the padding leaves room so it doesn't cover the content. */
+  position: relative;
+  min-height: 100vh;
+  padding-bottom: 2.5rem;
+}
+
+/* Comfortable row height for tapping on a phone. */
+.food-list .list-group-item {
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+
+/* Nutrition Facts label, styled after the FDA label. */
+.nutrition-label {
+  max-width: 380px;
+  margin: 0 auto;
+  border: 2px solid #000;
+  border-radius: 0;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+.nutrition-title {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 900;
+  border-bottom: 1px solid #000;
+}
+
+.nutrition-subtitle {
+  padding: 4px 0;
+  border-bottom: 10px solid #000;
+}
+
+.nutrition-calories {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-size: 1.6rem;
+  font-weight: 900;
+  border-bottom: 5px solid #000;
+}
+
+.nutrition-dv-head {
+  text-align: right;
+  font-size: 0.85rem;
+  font-weight: 700;
+  border-bottom: 1px solid #000;
+}
+
+.nutrition-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  border-bottom: 1px solid #000;
+}
+
+.nutrition-row.indent {
+  padding-left: 1rem;
+}
+
+.nutrition-footnote {
+  margin: 6px 0 0;
+  font-size: 0.75rem;
+}

@@ -1,0 +1,11 @@
+# Database login for the Flask server: personal, never committed.
+# Copy server/api/db.yml.example to server/api/db.yml and fill it in.
+server/api/db.yml
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+.venv/
